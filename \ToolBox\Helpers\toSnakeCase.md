@@ -1,4 +1,4 @@
-# UUID Utility
+# toSnakeCase Helper
 
 ## Change Log
  - v0.1 Initial Release
