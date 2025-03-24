@@ -4,7 +4,7 @@
  - v0.1 Initial Release
 
 ## Usage Example
-Generate UUID v4 easily:
+Convert string to snake_case:
 
 ```php
 use DanBaker\ToolBox\Helpers\StringHelper;
