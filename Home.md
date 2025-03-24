@@ -1,1 +1,1 @@
-_Sidebar
+[\ToolBox\Helpers\DebugHelper\memoryUsage](Debug Helper - Memory Usage)
