@@ -3,6 +3,7 @@
 This wiki documents the available helpers and tools in the ToolBox package.
 
 ## DateHelper
+- [DateHelper - nextWeekday](DateHelper%20-%20nextWeekday)
 - [DateHelper - previousWeekday](DateHelper%20-%20previousWeekday)
 
 ## DebugHelper
@@ -34,9 +35,6 @@ This wiki documents the available helpers and tools in the ToolBox package.
 - [StringHelper - toCamelCase](StringHelper%20-%20toCamelCase)
 - [StringHelper - toKebabCase](StringHelper%20-%20toKebabCase)
 - [StringHelper - toSnakeCase](StringHelper%20-%20toSnakeCase)
-
-## Uncategorized
-- [DateHelper-‐-nextWeekday](DateHelper-%FFFFFFFFFFFFFFE2-nextWeekday)
 
 ## Utilities
 - [Utilities - Uuid](Utilities%20-%20Uuid)
