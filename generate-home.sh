@@ -9,20 +9,40 @@ echo "" >> Home.md
 # Temp file for sorted output
 tempfile=$(mktemp)
 
+# URL-encode helper
+urlencode() {
+  local string="${1}"
+  local encoded=""
+  local pos c o
+
+  for (( pos=0 ; pos<${#string} ; pos++ )); do
+    c=${string:$pos:1}
+    case "$c" in
+      [-_.~a-zA-Z0-9] ) o="${c}" ;;
+      * ) printf -v o '%%%02X' "'$c"
+    esac
+    encoded+="${o}"
+  done
+  echo "${encoded}"
+}
+
 # Loop through all .md files except Home and Sidebar
 for file in *.md; do
     if [[ "$file" != "Home.md" && "$file" != "_Sidebar.md" ]]; then
         pagename="${file%.md}"
 
-        # Extract category from the part before ' - '
+        # Extract category before ' - '
         category=$(echo "$pagename" | sed -E 's/^(.*) - .*/\1/')
 
-        # Fallback if no match
+        # Fallback if empty
         if [[ -z "$category" || "$category" == "$pagename" ]]; then
             category="Uncategorized"
         fi
 
-        echo -e "$category\t$pagename" >> "$tempfile"
+        # Encode for URL
+        encoded=$(urlencode "$pagename")
+
+        echo -e "$category\t$pagename\t$encoded" >> "$tempfile"
     fi
 done
 
@@ -35,7 +55,7 @@ BEGIN { current="" }
         current = $1
         print "## " current
     }
-    print "- [" $2 "](" $2 ")"
+    print "- [" $2 "](" $3 ")"
 }' >> Home.md
 
 # Clean up

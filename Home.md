@@ -3,38 +3,37 @@
 This wiki documents the available helpers and tools in the ToolBox package.
 
 ## DebugHelper
-- [DebugHelper - dd](DebugHelper - dd)
-- [DebugHelper - executionTime](DebugHelper - executionTime)
-- [DebugHelper - logToFile](DebugHelper - logToFile)
-- [DebugHelper - memoryUsage](DebugHelper - memoryUsage)
+- [DebugHelper - dd](DebugHelper%20-%20dd)
+- [DebugHelper - executionTime](DebugHelper%20-%20executionTime)
+- [DebugHelper - logToFile](DebugHelper%20-%20logToFile)
+- [DebugHelper - memoryUsage](DebugHelper%20-%20memoryUsage)
 
 ## HttpHelper
-- [HttpHelper - getJsonInput](HttpHelper - getJsonInput)
-- [HttpHelper - redirect](HttpHelper - redirect)
-- [HttpHelper - responseJson](HttpHelper - responseJson)
+- [HttpHelper - getJsonInput](HttpHelper%20-%20getJsonInput)
+- [HttpHelper - redirect](HttpHelper%20-%20redirect)
+- [HttpHelper - responseJson](HttpHelper%20-%20responseJson)
 
 ## NumberHelper
-- [NumberHelper - bytesToHumanReadable](NumberHelper - bytesToHumanReadable)
-- [NumberHelper - formatCurrency](NumberHelper - formatCurrency)
-- [NumberHelper - percentage](NumberHelper - percentage)
+- [NumberHelper - bytesToHumanReadable](NumberHelper%20-%20bytesToHumanReadable)
+- [NumberHelper - formatCurrency](NumberHelper%20-%20formatCurrency)
+- [NumberHelper - percentage](NumberHelper%20-%20percentage)
 
 ## SecurityHelper
-- [SecurityHelper - escapeHtml](SecurityHelper - escapeHtml)
-- [SecurityHelper - generateToken](SecurityHelper - generateToken)
-- [SecurityHelper - hashPassword](SecurityHelper - hashPassword)
-- [SecurityHelper - isIpAddress](SecurityHelper - isIpAddress)
-- [SecurityHelper - isUuid](SecurityHelper - isUuid)
-- [SecurityHelper - sanitizeInput](SecurityHelper - sanitizeInput)
-- [SecurityHelper - verifyPassword](SecurityHelper - verifyPassword)
+- [SecurityHelper - escapeHtml](SecurityHelper%20-%20escapeHtml)
+- [SecurityHelper - generateToken](SecurityHelper%20-%20generateToken)
+- [SecurityHelper - hashPassword](SecurityHelper%20-%20hashPassword)
+- [SecurityHelper - isIpAddress](SecurityHelper%20-%20isIpAddress)
+- [SecurityHelper - isUuid](SecurityHelper%20-%20isUuid)
+- [SecurityHelper - sanitizeInput](SecurityHelper%20-%20sanitizeInput)
+- [SecurityHelper - verifyPassword](SecurityHelper%20-%20verifyPassword)
 
 ## StringHelper
-- [StringHelper - toCamelCase](StringHelper - toCamelCase)
-- [StringHelper - toKebabCase](StringHelper - toKebabCase)
-- [StringHelper - toSnakeCase](StringHelper - toSnakeCase)
+- [StringHelper - toCamelCase](StringHelper%20-%20toCamelCase)
+- [StringHelper - toKebabCase](StringHelper%20-%20toKebabCase)
+- [StringHelper - toSnakeCase](StringHelper%20-%20toSnakeCase)
 
 ## Uncategorized
-- [DateHelper -previousWeekday](DateHelper -previousWeekday)
+- [DateHelper -previousWeekday](DateHelper%20-previousWeekday)
 
 ## Utilities
-- [Utilities - Uuid](Utilities - Uuid)
-
+- [Utilities - Uuid](Utilities%20-%20Uuid)
