@@ -35,5 +35,8 @@ This wiki documents the available helpers and tools in the ToolBox package.
 - [StringHelper - toKebabCase](StringHelper%20-%20toKebabCase)
 - [StringHelper - toSnakeCase](StringHelper%20-%20toSnakeCase)
 
+## Uncategorized
+- [DateHelper-‐-nextWeekday](DateHelper-%FFFFFFFFFFFFFFE2-nextWeekday)
+
 ## Utilities
 - [Utilities - Uuid](Utilities%20-%20Uuid)
