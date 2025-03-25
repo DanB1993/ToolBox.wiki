@@ -14,15 +14,14 @@ for file in *.md; do
     if [[ "$file" != "Home.md" && "$file" != "_Sidebar.md" ]]; then
         pagename="${file%.md}"
 
-        # Extract category using POSIX-compatible sed
-        category=$(echo "$pagename" | sed -E 's|.*\\Helpers\\([^\\]+)\\.*|\1|')
+        # Extract category from the part before ' - '
+        category=$(echo "$pagename" | sed -E 's/^(.*) - .*/\1/')
 
-        # Fallback if extraction fails
-        if [[ "$category" == "$pagename" ]]; then
+        # Fallback if no match
+        if [[ -z "$category" || "$category" == "$pagename" ]]; then
             category="Uncategorized"
         fi
 
-        # Use tab as delimiter (safer for awk)
         echo -e "$category\t$pagename" >> "$tempfile"
     fi
 done

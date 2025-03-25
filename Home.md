@@ -2,38 +2,38 @@
 
 This wiki documents the available helpers and tools in the ToolBox package.
 
-## DateHelper
-- [\ToolBox\Helpers\DateHelper\previousWeekday](\ToolBox\Helpers\DateHelper\previousWeekday)
-
 ## DebugHelper
-- [\ToolBox\Helpers\DebugHelper\dd](\ToolBox\Helpers\DebugHelper\dd)
-- [\ToolBox\Helpers\DebugHelper\executionTime](\ToolBox\Helpers\DebugHelper\executionTime)
-- [\ToolBox\Helpers\DebugHelper\logToFile](\ToolBox\Helpers\DebugHelper\logToFile)
-- [\ToolBox\Helpers\DebugHelper\memoryUsage](\ToolBox\Helpers\DebugHelper\memoryUsage)
+- [DebugHelper - dd](DebugHelper - dd)
+- [DebugHelper - executionTime](DebugHelper - executionTime)
+- [DebugHelper - logToFile](DebugHelper - logToFile)
+- [DebugHelper - memoryUsage](DebugHelper - memoryUsage)
 
 ## HttpHelper
-- [\ToolBox\Helpers\HttpHelper\redirect](\ToolBox\Helpers\HttpHelper\redirect)
-- [\ToolBox\Helpers\HttpHelper\responseJson](\ToolBox\Helpers\HttpHelper\responseJson)
-- [\ToolBox\Helpers\HttpHelper\getJsonInput](\ToolBox\Helpers\HttpHelper\getJsonInput)
+- [HttpHelper - getJsonInput](HttpHelper - getJsonInput)
+- [HttpHelper - redirect](HttpHelper - redirect)
+- [HttpHelper - responseJson](HttpHelper - responseJson)
 
 ## NumberHelper
-- [\ToolBox\Helpers\NumberHelperytesToHumanReadable](\ToolBox\Helpers\NumberHelperytesToHumanReadable)
-- [\ToolBox\Helpers\NumberHelperormatCurrency](\ToolBox\Helpers\NumberHelperormatCurrency)
-- [\ToolBox\Helpers\NumberHelper\percentage](\ToolBox\Helpers\NumberHelper\percentage)
+- [NumberHelper - bytesToHumanReadable](NumberHelper - bytesToHumanReadable)
+- [NumberHelper - formatCurrency](NumberHelper - formatCurrency)
+- [NumberHelper - percentage](NumberHelper - percentage)
 
 ## SecurityHelper
-- [\ToolBox\Helpers\SecurityHelpererifyPassword](\ToolBox\Helpers\SecurityHelpererifyPassword)
-- [\ToolBox\Helpers\SecurityHelper\escapeHtml](\ToolBox\Helpers\SecurityHelper\escapeHtml)
-- [\ToolBox\Helpers\SecurityHelper\generateToken](\ToolBox\Helpers\SecurityHelper\generateToken)
-- [\ToolBox\Helpers\SecurityHelper\hashPassword](\ToolBox\Helpers\SecurityHelper\hashPassword)
-- [\ToolBox\Helpers\SecurityHelper\isIpAddress](\ToolBox\Helpers\SecurityHelper\isIpAddress)
-- [\ToolBox\Helpers\SecurityHelper\isUuid](\ToolBox\Helpers\SecurityHelper\isUuid)
-- [\ToolBox\Helpers\SecurityHelper\sanitizeInput](\ToolBox\Helpers\SecurityHelper\sanitizeInput)
+- [SecurityHelper - escapeHtml](SecurityHelper - escapeHtml)
+- [SecurityHelper - generateToken](SecurityHelper - generateToken)
+- [SecurityHelper - hashPassword](SecurityHelper - hashPassword)
+- [SecurityHelper - isIpAddress](SecurityHelper - isIpAddress)
+- [SecurityHelper - isUuid](SecurityHelper - isUuid)
+- [SecurityHelper - sanitizeInput](SecurityHelper - sanitizeInput)
+- [SecurityHelper - verifyPassword](SecurityHelper - verifyPassword)
 
 ## StringHelper
-- [\ToolBox\Helpers\StringHelper](\ToolBox\Helpers\StringHelper)
-- [\ToolBox\Helpers\StringHelper](\ToolBox\Helpers\StringHelper)
-- [\ToolBox\Helpers\StringHelper](\ToolBox\Helpers\StringHelper)
+- [StringHelper - toCamelCase](StringHelper - toCamelCase)
+- [StringHelper - toKebabCase](StringHelper - toKebabCase)
+- [StringHelper - toSnakeCase](StringHelper - toSnakeCase)
 
 ## Uncategorized
-- [\ToolBox\Utilities\Uuid](\ToolBox\Utilities\Uuid)
+- [DateHelper -previousWeekday](DateHelper -previousWeekday)
+
+## Utilities
+- [Utilities - Uuid](Utilities - Uuid)
