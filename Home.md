@@ -12,8 +12,8 @@ This wiki documents the available helpers and tools in the ToolBox package.
 - [\ToolBox\Helpers\DebugHelper\memoryUsage](\ToolBox\Helpers\DebugHelper\memoryUsage)
 
 ## HttpHelper
-- [\ToolBox\Helpers\HttpHelperedirect](\ToolBox\Helpers\HttpHelperedirect)
-- [\ToolBox\Helpers\HttpHelperesponseJson](\ToolBox\Helpers\HttpHelperesponseJson)
+- [\ToolBox\Helpers\HttpHelper\redirect](\ToolBox\Helpers\HttpHelper\redirect)
+- [\ToolBox\Helpers\HttpHelper\responseJson](\ToolBox\Helpers\HttpHelper\responseJson)
 - [\ToolBox\Helpers\HttpHelper\getJsonInput](\ToolBox\Helpers\HttpHelper\getJsonInput)
 
 ## NumberHelper
