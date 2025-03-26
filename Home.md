@@ -3,6 +3,8 @@
 This wiki documents the available helpers and tools in the ToolBox package.
 
 ## DateHelper
+- [DateHelper - humanReadableDiff](DateHelper%20-%20humanReadableDiff)
+- [DateHelper - isWeekend](DateHelper%20-%20isWeekend)
 - [DateHelper - nextWeekday](DateHelper%20-%20nextWeekday)
 - [DateHelper - previousWeekday](DateHelper%20-%20previousWeekday)
 
@@ -37,4 +39,5 @@ This wiki documents the available helpers and tools in the ToolBox package.
 - [StringHelper - toSnakeCase](StringHelper%20-%20toSnakeCase)
 
 ## Utilities
+- [Utilities - Password](Utilities%20-%20Password)
 - [Utilities - Uuid](Utilities%20-%20Uuid)
