@@ -26,24 +26,24 @@ urlencode() {
   echo "${encoded}"
 }
 
-# Loop through all .md files except Home and Sidebar
-for file in *.md; do
-    if [[ "$file" != "Home.md" && "$file" != "_Sidebar.md" ]]; then
-        pagename="${file%.md}"
+# Loop through all .md files in subdirectories too (excluding Home and Sidebar)
+find . -type f -name "*.md" ! -name "Home.md" ! -name "_Sidebar.md" | while read -r file; do
+    # Remove leading ./ and .md extension
+    relpath="${file#./}"
+    pagename="${relpath%.md}"
+    filename="$(basename "$pagename")"
+    folder="$(basename "$(dirname "$file")")"
 
-        # Extract category before ' - '
-        category=$(echo "$pagename" | sed -E 's/^(.*) - .*/\1/')
+    # Prettify display name (e.g., camelCase → camel Case)
+    displayname=$(echo "$filename" | sed -E 's/([a-z])([A-Z])/\1 \2/g')
 
-        # Fallback if empty
-        if [[ -z "$category" || "$category" == "$pagename" ]]; then
-            category="Uncategorized"
-        fi
+    # URL-encode the relative path
+    encoded=$(urlencode "$pagename")
 
-        # Encode for URL
-        encoded=$(urlencode "$pagename")
+    # Use folder as category
+    category="${folder:-Uncategorized}"
 
-        echo -e "$category\t$pagename\t$encoded" >> "$tempfile"
-    fi
+    echo -e "$category\t$displayname\t$encoded" >> "$tempfile"
 done
 
 # Sort and group by category using tab delimiter
