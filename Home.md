@@ -4,6 +4,7 @@ This wiki documents the available helpers and tools in the ToolBox package.
 
 ## DateHelper
 - [DateHelper - humanReadableDiff](DateHelper%20-%20humanReadableDiff)
+- [DateHelper - isDate](DateHelper%20-%20isDate)
 - [DateHelper - isWeekend](DateHelper%20-%20isWeekend)
 - [DateHelper - nextWeekday](DateHelper%20-%20nextWeekday)
 - [DateHelper - previousWeekday](DateHelper%20-%20previousWeekday)
@@ -13,6 +14,11 @@ This wiki documents the available helpers and tools in the ToolBox package.
 - [DebugHelper - executionTime](DebugHelper%20-%20executionTime)
 - [DebugHelper - logToFile](DebugHelper%20-%20logToFile)
 - [DebugHelper - memoryUsage](DebugHelper%20-%20memoryUsage)
+
+## EnvironmentHelper
+- [EnvironmentHelper - getEnv](EnvironmentHelper%20-%20getEnv)
+- [EnvironmentHelper - isDevelopment](EnvironmentHelper%20-%20isDevelopment)
+- [EnvironmentHelper - isTesting](EnvironmentHelper%20-%20isTesting)
 
 ## HttpHelper
 - [HttpHelper - getJsonInput](HttpHelper%20-%20getJsonInput)
@@ -37,7 +43,12 @@ This wiki documents the available helpers and tools in the ToolBox package.
 - [StringHelper - toCamelCase](StringHelper%20-%20toCamelCase)
 - [StringHelper - toKebabCase](StringHelper%20-%20toKebabCase)
 - [StringHelper - toSnakeCase](StringHelper%20-%20toSnakeCase)
+- [StringHelper - truncase](StringHelper%20-%20truncase)
 
 ## Utilities
 - [Utilities - Password](Utilities%20-%20Password)
 - [Utilities - Uuid](Utilities%20-%20Uuid)
+
+## ValidationHelper
+- [ValidationHelper - isAlphaNumeric](ValidationHelper%20-%20isAlphaNumeric)
+- [ValidationHelper - isJson](ValidationHelper%20-%20isJson)
