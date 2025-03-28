@@ -31,14 +31,14 @@ find . -type f -name "*.md" ! -name "Home.md" ! -name "_Sidebar.md" | while read
     # Remove leading ./ and .md extension
     relpath="${file#./}"
     pagename="${relpath%.md}"
-    filename="$(basename "$pagename")"
+    filename="$(basename "$file" .md)"
     folder="$(basename "$(dirname "$file")")"
 
-    # Prettify display name (e.g., camelCase → camel Case)
+    # Prettify display name (unchanged)
     displayname=$(echo "$filename" | sed -E 's/([a-z])([A-Z])/\1 \2/g')
 
-    # URL-encode the relative path
-    encoded=$(urlencode "$pagename")
+    # URL = just the filename
+    encoded=$(urlencode "$filename")
 
     # Use folder as category
     category="${folder:-Uncategorized}"
