@@ -3,52 +3,56 @@
 This wiki documents the available helpers and tools in the ToolBox package.
 
 ## DateHelper
-- [DateHelper - humanReadableDiff](DateHelper%20-%20humanReadableDiff)
-- [DateHelper - isDate](DateHelper%20-%20isDate)
-- [DateHelper - isWeekend](DateHelper%20-%20isWeekend)
-- [DateHelper - nextWeekday](DateHelper%20-%20nextWeekday)
-- [DateHelper - previousWeekday](DateHelper%20-%20previousWeekday)
+- [Date Helper - human Readable Diff](DateHelper%2FDateHelper%20-%20humanReadableDiff)
+- [Date Helper - is Date](DateHelper%2FDateHelper%20-%20isDate)
+- [Date Helper - is Weekend](DateHelper%2FDateHelper%20-%20isWeekend)
+- [Date Helper - next Weekday](DateHelper%2FDateHelper%20-%20nextWeekday)
+- [Date Helper - previous Weekday](DateHelper%2FDateHelper%20-%20previousWeekday)
 
 ## DebugHelper
-- [DebugHelper - dd](DebugHelper%20-%20dd)
-- [DebugHelper - executionTime](DebugHelper%20-%20executionTime)
-- [DebugHelper - logToFile](DebugHelper%20-%20logToFile)
-- [DebugHelper - memoryUsage](DebugHelper%20-%20memoryUsage)
+- [Debug Helper - dd](DebugHelper%2FDebugHelper%20-%20dd)
+- [Debug Helper - execution Time](DebugHelper%2FDebugHelper%20-%20executionTime)
+- [Debug Helper - log To File](DebugHelper%2FDebugHelper%20-%20logToFile)
+- [Debug Helper - memory Usage](DebugHelper%2FDebugHelper%20-%20memoryUsage)
 
 ## EnvironmentHelper
-- [EnvironmentHelper - getEnv](EnvironmentHelper%20-%20getEnv)
-- [EnvironmentHelper - isDevelopment](EnvironmentHelper%20-%20isDevelopment)
-- [EnvironmentHelper - isTesting](EnvironmentHelper%20-%20isTesting)
+- [Environment Helper - get Env](EnvironmentHelper%2FEnvironmentHelper%20-%20getEnv)
+- [Environment Helper - is Development](EnvironmentHelper%2FEnvironmentHelper%20-%20isDevelopment)
+- [Environment Helper - is Testing](EnvironmentHelper%2FEnvironmentHelper%20-%20isTesting)
+
+## FileSystemHelper
+- [File System Helper - is Absolute Path](FileSystemHelper%2FFileSystemHelper%20-%20isAbsolutePath)
+- [File System Helper - normalize Path](FileSystemHelper%2FFileSystemHelper%20-%20normalizePath)
 
 ## HttpHelper
-- [HttpHelper - getJsonInput](HttpHelper%20-%20getJsonInput)
-- [HttpHelper - redirect](HttpHelper%20-%20redirect)
-- [HttpHelper - responseJson](HttpHelper%20-%20responseJson)
+- [Http Helper - get Json Input](HttpHelper%2FHttpHelper%20-%20getJsonInput)
+- [Http Helper - redirect](HttpHelper%2FHttpHelper%20-%20redirect)
+- [Http Helper - response Json](HttpHelper%2FHttpHelper%20-%20responseJson)
 
 ## NumberHelper
-- [NumberHelper - bytesToHumanReadable](NumberHelper%20-%20bytesToHumanReadable)
-- [NumberHelper - formatCurrency](NumberHelper%20-%20formatCurrency)
-- [NumberHelper - percentage](NumberHelper%20-%20percentage)
+- [Number Helper - bytes To Human Readable](NumberHelper%2FNumberHelper%20-%20bytesToHumanReadable)
+- [Number Helper - format Currency](NumberHelper%2FNumberHelper%20-%20formatCurrency)
+- [Number Helper - percentage](NumberHelper%2FNumberHelper%20-%20percentage)
 
 ## SecurityHelper
-- [SecurityHelper - escapeHtml](SecurityHelper%20-%20escapeHtml)
-- [SecurityHelper - generateToken](SecurityHelper%20-%20generateToken)
-- [SecurityHelper - hashPassword](SecurityHelper%20-%20hashPassword)
-- [SecurityHelper - isIpAddress](SecurityHelper%20-%20isIpAddress)
-- [SecurityHelper - isUuid](SecurityHelper%20-%20isUuid)
-- [SecurityHelper - sanitizeInput](SecurityHelper%20-%20sanitizeInput)
-- [SecurityHelper - verifyPassword](SecurityHelper%20-%20verifyPassword)
+- [Security Helper - escape Html](SecurityHelper%2FSecurityHelper%20-%20escapeHtml)
+- [Security Helper - generate Token](SecurityHelper%2FSecurityHelper%20-%20generateToken)
+- [Security Helper - hash Password](SecurityHelper%2FSecurityHelper%20-%20hashPassword)
+- [Security Helper - is Ip Address](SecurityHelper%2FSecurityHelper%20-%20isIpAddress)
+- [Security Helper - is Uuid](SecurityHelper%2FSecurityHelper%20-%20isUuid)
+- [Security Helper - sanitize Input](SecurityHelper%2FSecurityHelper%20-%20sanitizeInput)
+- [Security Helper - verify Password](SecurityHelper%2FSecurityHelper%20-%20verifyPassword)
 
 ## StringHelper
-- [StringHelper - toCamelCase](StringHelper%20-%20toCamelCase)
-- [StringHelper - toKebabCase](StringHelper%20-%20toKebabCase)
-- [StringHelper - toSnakeCase](StringHelper%20-%20toSnakeCase)
-- [StringHelper - truncase](StringHelper%20-%20truncase)
+- [String Helper - to Camel Case](StringHelper%2FStringHelper%20-%20toCamelCase)
+- [String Helper - to Kebab Case](StringHelper%2FStringHelper%20-%20toKebabCase)
+- [String Helper - to Snake Case](StringHelper%2FStringHelper%20-%20toSnakeCase)
+- [String Helper - truncase](StringHelper%2FStringHelper%20-%20truncase)
 
 ## Utilities
-- [Utilities - Password](Utilities%20-%20Password)
-- [Utilities - Uuid](Utilities%20-%20Uuid)
+- [Utilities - Password](Utilities%2FUtilities%20-%20Password)
+- [Utilities - Uuid](Utilities%2FUtilities%20-%20Uuid)
 
 ## ValidationHelper
-- [ValidationHelper - isAlphaNumeric](ValidationHelper%20-%20isAlphaNumeric)
-- [ValidationHelper - isJson](ValidationHelper%20-%20isJson)
+- [Validation Helper - is Alpha Numeric](ValidationHelper%2FValidationHelper%20-%20isAlphaNumeric)
+- [Validation Helper - is Json](ValidationHelper%2FValidationHelper%20-%20isJson)
