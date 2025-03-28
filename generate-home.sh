@@ -34,8 +34,12 @@ find . -type f -name "*.md" ! -name "Home.md" ! -name "_Sidebar.md" | while read
     filename="$(basename "$file" .md)"
     folder="$(basename "$(dirname "$file")")"
 
-    # Prettify display name (unchanged)
-    displayname=$(echo "$filename" | sed -E 's/([a-z])([A-Z])/\1 \2/g')
+    # Split at the first hyphen
+    prefix="${filename%% -*}"
+    suffix="${filename#*- }"
+
+    # Keep display name exactly as-is
+    displayname="$prefix - $suffix"
 
     # URL = just the filename
     encoded=$(urlencode "$filename")
