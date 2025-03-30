@@ -21,7 +21,9 @@ This wiki documents the available helpers and tools in the ToolBox package.
 - [EnvironmentHelper - isTesting](EnvironmentHelper%20-%20isTesting)
 
 ## FileSystemHelper
+- [FileSystemHelper - deleteDirectory](FileSystemHelper%20-%20deleteDirectory)
 - [FileSystemHelper - isAbsolutePath](FileSystemHelper%20-%20isAbsolutePath)
+- [FileSystemHelper - listFiles](FileSystemHelper%20-%20listFiles)
 - [FileSystemHelper - normalizePath](FileSystemHelper%20-%20normalizePath)
 
 ## HttpHelper
