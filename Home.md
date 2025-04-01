@@ -26,6 +26,9 @@ This wiki documents the available helpers and tools in the ToolBox package.
 - [FileSystemHelper - listFiles](FileSystemHelper%20-%20listFiles)
 - [FileSystemHelper - normalizePath](FileSystemHelper%20-%20normalizePath)
 
+## FormatHelper
+- [FormatHelper - phoneNumber](FormatHelper%20-%20phoneNumber)
+
 ## HttpHelper
 - [HttpHelper - getJsonInput](HttpHelper%20-%20getJsonInput)
 - [HttpHelper - redirect](HttpHelper%20-%20redirect)
@@ -46,6 +49,10 @@ This wiki documents the available helpers and tools in the ToolBox package.
 - [SecurityHelper - verifyPassword](SecurityHelper%20-%20verifyPassword)
 
 ## StringHelper
+- [StringHelper - maskString](StringHelper%20-%20maskString)
+- [StringHelper - pluralize](StringHelper%20-%20pluralize)
+- [StringHelper - singularize](StringHelper%20-%20singularize)
+- [StringHelper - slugify](StringHelper%20-%20slugify)
 - [StringHelper - toCamelCase](StringHelper%20-%20toCamelCase)
 - [StringHelper - toKebabCase](StringHelper%20-%20toKebabCase)
 - [StringHelper - toSnakeCase](StringHelper%20-%20toSnakeCase)
