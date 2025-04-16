@@ -1,6 +1,7 @@
 # Debug Helper: memoryUsage
 
 ## Change Log
+- **v1.0** Updated all helpers to use a dynamic `ToolBox` facade for easier access and consistency across the library.
 - **v0.2** Added optional `$realUsage` parameter for greater flexibility; improved PHPDoc and method naming for clarity and robustness.
 - **v0.1** Initial Release
 
@@ -8,13 +9,14 @@
 Check memory usage quickly:
 
 ```php
-use DanBaker\ToolBox\Helpers\DebugHelper;
+use DanBaker\ToolBox\ToolBox;
 
 // Get formatted memory usage (default)
-echo DebugHelper::getMemoryUsage(); // outputs: "2.00 MB"
+echo ToolBox::debug()->getMemoryUsage(); // outputs: "2.00 MB"
 
 // Get raw integer memory usage in bytes
-echo DebugHelper::getMemoryUsage(false); // outputs: "2097152"
+echo ToolBox::debug()->getMemoryUsage(false); // outputs: "2097152"
 
 // Get actual (not real) memory usage in formatted form
-echo DebugHelper::getMemoryUsage(true, false); // outputs: "1.85 MB"
+echo ToolBox::debug()->getMemoryUsage(true, false); // outputs: "1.85 MB"
+```

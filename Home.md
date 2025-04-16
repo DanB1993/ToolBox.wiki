@@ -2,42 +2,43 @@
 
 This wiki documents the available helpers and tools in the ToolBox package.
 
-## DateHelper
-- [DateHelper - humanReadableDiff](DateHelper%20-%20humanReadableDiff)
-- [DateHelper - isDate](DateHelper%20-%20isDate)
-- [DateHelper - isWeekend](DateHelper%20-%20isWeekend)
-- [DateHelper - nextWeekday](DateHelper%20-%20nextWeekday)
-- [DateHelper - previousWeekday](DateHelper%20-%20previousWeekday)
+## DateTools
+- [DateTools - humanReadableDiff](DateTools%20-%20humanReadableDiff)
+- [DateTools - isDate](DateTools%20-%20isDate)
+- [DateTools - isWeekend](DateTools%20-%20isWeekend)
+- [DateTools - nextWeekday](DateTools%20-%20nextWeekday)
+- [DateTools - previousWeekday](DateTools%20-%20previousWeekday)
 
-## DebugHelper
-- [DebugHelper - dd](DebugHelper%20-%20dd)
-- [DebugHelper - executionTime](DebugHelper%20-%20executionTime)
-- [DebugHelper - logToFile](DebugHelper%20-%20logToFile)
-- [DebugHelper - memoryUsage](DebugHelper%20-%20memoryUsage)
+## DebugTools
+- [DebugTools - dd](DebugTools%20-%20dd)
+- [DebugTools - executionTime](DebugTools%20-%20executionTime)
+- [DebugTools - logToFile](DebugTools%20-%20logToFile)
+- [DebugTools - memoryUsage](DebugTools%20-%20memoryUsage)
 
-## EnvironmentHelper
-- [EnvironmentHelper - getEnv](EnvironmentHelper%20-%20getEnv)
-- [EnvironmentHelper - isDevelopment](EnvironmentHelper%20-%20isDevelopment)
-- [EnvironmentHelper - isTesting](EnvironmentHelper%20-%20isTesting)
+## EnvironmentTools
+- [EnvironmentTools - getEnv](EnvironmentTools%20-%20getEnv)
+- [EnvironmentTools - isDevelopment](EnvironmentTools%20-%20isDevelopment)
+- [EnvironmentTools - isProduction](EnvironmentTools%20-%20isProduction)
+- [EnvironmentTools - isTesting](EnvironmentTools%20-%20isTesting)
 
-## FileSystemHelper
-- [FileSystemHelper - deleteDirectory](FileSystemHelper%20-%20deleteDirectory)
-- [FileSystemHelper - isAbsolutePath](FileSystemHelper%20-%20isAbsolutePath)
-- [FileSystemHelper - listFiles](FileSystemHelper%20-%20listFiles)
-- [FileSystemHelper - normalizePath](FileSystemHelper%20-%20normalizePath)
+## FileSystemTools
+- [FileSystemTools - deleteDirectory](FileSystemTools%20-%20deleteDirectory)
+- [FileSystemTools - isAbsolutePath](FileSystemTools%20-%20isAbsolutePath)
+- [FileSystemTools - listFiles](FileSystemTools%20-%20listFiles)
+- [FileSystemTools - normalizePath](FileSystemTools%20-%20normalizePath)
 
-## FormatHelper
-- [FormatHelper - phoneNumber](FormatHelper%20-%20phoneNumber)
+## FormatTools
+- [FormatTools - phoneNumber](FormatTools%20-%20phoneNumber)
 
-## HttpHelper
-- [HttpHelper - getJsonInput](HttpHelper%20-%20getJsonInput)
-- [HttpHelper - redirect](HttpHelper%20-%20redirect)
-- [HttpHelper - responseJson](HttpHelper%20-%20responseJson)
+## HttpTools
+- [HttpTools - getJsonInput](HttpTools%20-%20getJsonInput)
+- [HttpTools - redirect](HttpTools%20-%20redirect)
+- [HttpTools - responseJson](HttpTools%20-%20responseJson)
 
-## NumberHelper
-- [NumberHelper - bytesToHumanReadable](NumberHelper%20-%20bytesToHumanReadable)
-- [NumberHelper - formatCurrency](NumberHelper%20-%20formatCurrency)
-- [NumberHelper - percentage](NumberHelper%20-%20percentage)
+## NumberTools
+- [NumberTools - bytesToHumanReadable](NumberTools%20-%20bytesToHumanReadable)
+- [NumberTools - formatCurrency](NumberTools%20-%20formatCurrency)
+- [NumberTools - percentage](NumberTools%20-%20percentage)
 
 ## SecurityHelper
 - [SecurityHelper - escapeHtml](SecurityHelper%20-%20escapeHtml)
@@ -51,6 +52,7 @@ This wiki documents the available helpers and tools in the ToolBox package.
 ## StringHelper
 - [StringHelper - maskString](StringHelper%20-%20maskString)
 - [StringHelper - pluralize](StringHelper%20-%20pluralize)
+- [StringHelper - randomString](StringHelper%20-%20randomString)
 - [StringHelper - singularize](StringHelper%20-%20singularize)
 - [StringHelper - slugify](StringHelper%20-%20slugify)
 - [StringHelper - toCamelCase](StringHelper%20-%20toCamelCase)

@@ -1,6 +1,7 @@
 # HTTP Helper: `redirect`
 
 ## Change Log
+- **v1.0** Updated all helpers to use a dynamic `ToolBox` facade for easier access and consistency across the library.
 - **v0.1** Initial Release
 - **v0.6** Added optional `$exit` parameter, input validation, and CRLF protection.
 
@@ -10,16 +11,17 @@ Easily redirect users to another URL using a static helper method. Supports temp
 ## Usage Example
 
 ```php
-use DanBaker\ToolBox\Helpers\HttpHelper;
+use DanBaker\ToolBox\ToolBox;
 
 // Temporary redirect (302 - default)
-HttpHelper::redirect('https://example.com');
+ToolBox::http()->redirect('https://example.com');
 
 // Permanent redirect (301)
-HttpHelper::redirect('https://example.com', 301);
+ToolBox::http()->redirect('https://example.com', 301);
 
 // Relative redirect (e.g. within your app)
-HttpHelper::redirect('/dashboard');
+ToolBox::http()->redirect('/dashboard');
 
 // In testing environments or when you don't want to exit:
-HttpHelper::redirect('https://example.com', 302, false);
+ToolBox::http()->redirect('https://example.com', 302, false);
+```
