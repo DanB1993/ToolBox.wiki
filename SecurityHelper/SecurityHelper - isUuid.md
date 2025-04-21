@@ -1,6 +1,7 @@
 # Security Helper: isUuid
 
 ## Change Log
+- **v1.1** Updated to support all versions of UUID (v1 - v8)
 - **v1.0** Updated all helpers to use a dynamic `ToolBox` facade for easier access and consistency across the library.
 - **v0.3** Initial Release
 

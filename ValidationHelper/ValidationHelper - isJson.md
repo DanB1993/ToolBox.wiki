@@ -1,6 +1,7 @@
 # Validation Helper: isJson
 
 ## Change Log
+- **v1.1** Updated function to return `false` is json_decode throws an error
 - **v1.0** Updated all helpers to use a dynamic `ToolBox` facade for easier access and consistency across the library.
 - **v0.4** Initial Release
 
