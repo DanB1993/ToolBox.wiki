@@ -31,6 +31,7 @@ This wiki documents the available helpers and tools in the ToolBox package.
 - [FormatTools - phoneNumber](FormatTools%20-%20phoneNumber)
 
 ## HttpTools
+- [HttpTools - client](HttpTools%20-%20client)
 - [HttpTools - getJsonInput](HttpTools%20-%20getJsonInput)
 - [HttpTools - redirect](HttpTools%20-%20redirect)
 - [HttpTools - responseJson](HttpTools%20-%20responseJson)
